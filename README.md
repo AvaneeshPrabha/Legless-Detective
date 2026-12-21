@@ -1,6 +1,6 @@
 # LEGLESS DETECTIVE
 
-Official repository for the video game *Legless Detective* by [Your Name / Team Name] — **1st Place Winner at 8-Bit Jam**. Built in Python with Pygame using VS Code and Live Share, featuring custom pixel art sprites created in Piskel.
+Official repository for the video game *Legless Detective* by The Three Detectives — **1st Place Winner at 8-Bit Jam**. Built in Python with Pygame using VS Code and Live Share, featuring custom pixel art sprites created in Piskel.
 
 ## About
 
